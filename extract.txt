@@ -1,0 +1,5 @@
+Agent Instructions:
+1. Open the dynamic chart page given in the assignment link.
+2. Extract the data points (Date codes mapped to whole-dollar integers) and assignment ID.
+3. Format as a JSON object: {"assignment": "...", "values": {"D01": 12345, ...}}.
+4. Save as report.json and push to GitHub along with README.md and this extract.txt file.
